@@ -175,6 +175,7 @@ img {
 	top: 0;
 	right: -400px;
 	transition: .3s ease;
+	z-index: 3;
 }
 
 .burger__content.active {
