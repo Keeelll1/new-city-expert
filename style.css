@@ -423,4 +423,8 @@ img {
 	.intro__right {
 		height: 293px;
 	}
+
+	.intro__item {
+		padding: 8px 10px;
+	}
 }
