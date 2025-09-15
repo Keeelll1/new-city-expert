@@ -654,4 +654,9 @@ img {
 	.about__photo {
 		min-width: 180px;
 	}
+
+	.about__background {
+		right: -200px;
+		top: 10%;
+	}
 }
