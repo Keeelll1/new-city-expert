@@ -66,8 +66,9 @@ img {
 	--black: #000000;
 	--white: #ffffff;
 	--light-black: rgba(36, 33, 33, 1);
-	--gray: rgba(235, 235, 235, 1);
+	--light-gray: rgba(235, 235, 235, 1);
 	--green: rgba(2, 78, 77, 1);
+	--gray: rgba(127, 127, 127, 1);
 }
 
 .container {
@@ -310,7 +311,7 @@ img {
 }
 
 .intro__item {
-	background-color: var(--gray);
+	background-color: var(--light-gray);
 	border-radius: 100px;
 	display: flex;
 	justify-content: center;
@@ -348,6 +349,11 @@ img {
 	font-size: 18px;
 	font-weight: 600;
 	white-space: nowrap;
+}
+
+.intro__btn:hover {
+	transform: scale(1.05);
+	transition: .3s ease;
 }
 
 .intro__right {
@@ -531,6 +537,11 @@ img {
 	justify-content: center;
 }
 
+.about__btn:hover {
+	transform: scale(1.1);
+	transition: .3s ease;
+}
+
 @media (max-width: 1200px) {
 	.about__background {
 		transform: translateY(-20%) rotate(180deg) scale(0.8);
@@ -661,4 +672,104 @@ img {
 	.about__photo {
 		min-width: 180px;
 	}
+}
+
+/* map */
+
+.map {
+	padding: 100px 0 150px 0;
+}
+
+.map__wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	border: 1px solid var(--light-brown);
+	border-radius: 20px;
+	padding: 80px 111px 60px 111px;
+}
+
+.map__text {
+	font-size: 14px;
+	font-weight: 400;
+	color: var(--gray);
+	text-align: center;
+}
+
+.map__content {
+	position: relative;
+}
+
+.map__item {
+	position: absolute;
+	border-radius: 50%;
+	background-color: var(--black);
+	width: 56px;
+	height: 56px;
+	color: var(--white);
+	text-transform: uppercase;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 700;
+	font-size: 10px;
+	text-align: center;
+	transform: translate(-50%, -50%) scale(1);
+	cursor: pointer;
+}
+
+.map__item:hover {
+	transform: translate(-50%, -50%) scale(1.05);
+	transition: background-color .3s ease;
+	background-color: var(--brown);
+}
+
+.map__item:nth-of-type(1) {
+	top: 56%;
+	left: 29%;
+}
+
+.map__item:nth-of-type(2) {
+	top: 56%;
+	left: 20%;
+}
+
+.map__item:nth-of-type(3) {
+	top: 35%;
+	left: 13%;
+}
+
+.map__item:nth-of-type(4) {
+	top: 17%;
+	left: 15%;
+}
+
+.map__item:nth-of-type(5) {
+	top: 17%;
+	left: 29%;
+}
+
+.map__item:nth-of-type(6) {
+	top: 5%;
+	left: 40%;
+}
+
+.map__item:nth-of-type(7) {
+	top: 12%;
+	left: 48%;
+}
+
+.map__item:nth-of-type(8) {
+  	top: 15%;
+	left: 56%;
+}
+
+.map__item:nth-of-type(9) {
+	top: 20%;
+	left: 72%;
+}
+
+.map__item:nth-of-type(10) {
+	top: 19%;
+	left: 85%;
 }
