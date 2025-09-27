@@ -596,6 +596,7 @@ img {
 @media (max-width: 650px) {
 	.about {
 		padding-top: 10px;
+		padding-bottom: 50px;
 	}
 
 	.title {
@@ -678,6 +679,15 @@ img {
 
 .map {
 	padding: 100px 0 150px 0;
+	position: relative;
+}
+
+.map__background {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: -1;
 }
 
 .map__wrapper {
@@ -687,6 +697,7 @@ img {
 	border: 1px solid var(--light-brown);
 	border-radius: 20px;
 	padding: 80px 111px 60px 111px;
+	background-color: var(--white);
 }
 
 .map__text {
@@ -772,4 +783,269 @@ img {
 .map__item:nth-of-type(10) {
 	top: 19%;
 	left: 85%;
+}
+
+.map__item:nth-of-type(11) {
+	top: 56%;
+	left: 29%;
+}
+
+.map__item:nth-of-type(12) {
+	top: 56%;
+	left: 20%;
+}
+
+.map__item:nth-of-type(13) {
+	top: 35%;
+	left: 13%;
+}
+
+.map__item:nth-of-type(14) {
+	top: 17%;
+	left: 15%;
+}
+
+.map__item:nth-of-type(15) {
+	top: 17%;
+	left: 29%;
+}
+
+.map__item:nth-of-type(16) {
+	top: 5%;
+	left: 40%;
+}
+
+.map__item:nth-of-type(17) {
+	top: 12%;
+	left: 48%;
+}
+
+.map__item:nth-of-type(18) {
+  	top: 15%;
+	left: 56%;
+}
+
+.map__item:nth-of-type(19) {
+	top: 20%;
+	left: 72%;
+}
+
+.map__item:nth-of-type(20) {
+	top: 19%;
+	left: 85%;
+}
+
+.map__item--mobile {
+	display: none;
+}
+
+.map__content--mobile {
+	display: none;
+}
+
+@media (max-width: 1000px) {
+	.map__wrapper {
+		padding: 60px 90px 40px 90px;
+	}
+
+	.map {
+		padding: 75px 0 100px 0;
+	}
+
+	.map__item {
+		font-size: 8px;
+		width: 48px;
+    	height: 48px;
+	}
+}
+
+@media (max-width: 850px) {
+	.map {
+		padding: 50px 0 75px 0;
+	}
+
+	.map__item {
+		display: none;
+		width: 40px;
+    	height: 40px;
+	}
+
+	.map__item--mobile {
+		display: flex;
+		font-size: 18px;
+		font-weight: 500;
+	}
+
+	.map__wrapper {
+		padding: 60px 0 40px 0;
+		border: none;
+	}
+
+	.map__background {
+		display: none;
+	}
+
+	.map__content {
+		padding: 32px 15px 12px 15px;
+		border: 1px solid var(--light-brown);
+		border-radius: 15px;
+	}
+
+	.map__content--mobile {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		column-gap: 15px;
+		row-gap: 10px;
+	}
+
+	.map__card {
+		border: 1px solid var(--light-brown);
+		border-radius: 100px;
+		padding: 13px 20px;
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		font-weight: 500;
+		cursor: pointer;
+	}
+
+	.map__card--number {
+		width: 35px;
+		height: 35px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background-color: var(--black);
+		border-radius: 50%;
+		color: var(--white);
+	}
+
+	.map__content--mobile {
+		display: grid;
+	}
+
+	.map__item:nth-of-type(11) {
+		top: 61%;
+	}
+
+	.map__item:nth-of-type(12) {
+		top: 61%;
+	}
+
+	.map__item:nth-of-type(13) {
+		top: 40%;
+	}
+
+	.map__item:nth-of-type(14) {
+		top: 27%;
+	}
+
+	.map__item:nth-of-type(15) {
+		top: 22%;
+	}
+
+	.map__item:nth-of-type(16) {
+		top: 10%;
+	}
+
+	.map__item:nth-of-type(17) {
+		top: 17%;
+	}
+
+	.map__item:nth-of-type(18) {
+		top: 25%;
+	}
+
+	.map__item:nth-of-type(19) {
+		top: 25%;
+	}
+
+	.map__item:nth-of-type(20) {
+		top: 28%;
+	}
+
+	.map__text {
+		display: none;
+	}
+
+	.map__text--mobile {
+		display: block;
+	}
+}
+
+@media (max-width: 650px) {
+	.map {
+		padding-top: 20px;
+		padding-bottom: 50px;
+	}
+
+	.map__wrapper {
+		padding: 0;
+	}
+}
+
+@media (max-width: 550px) {
+	.map__item--mobile {
+		width: 30px;
+		height: 30px;
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 450px) {
+	.map__item--mobile {
+		width: 21px;
+		height: 21px;
+		font-size: 11px;
+	}
+
+	.map__card--number {
+		width: 24px;
+		height: 24px;
+		font-size: 11px;
+	}
+
+	.map__card--text {
+		font-size: 14px;
+	}
+
+	.map__item:nth-of-type(11) {
+		top: 65%;
+	}
+
+	.map__item:nth-of-type(12) {
+		top: 61%;
+	}
+
+	.map__item:nth-of-type(13) {
+		top: 40%;
+	}
+
+	.map__item:nth-of-type(14) {
+		top: 27%;
+	}
+
+	.map__item:nth-of-type(15) {
+		top: 22%;
+	}
+
+	.map__item:nth-of-type(16) {
+		top: 15%;
+	}
+
+	.map__item:nth-of-type(17) {
+		top: 20%;
+	}
+
+	.map__item:nth-of-type(18) {
+		top: 30%;
+	}
+
+	.map__item:nth-of-type(19) {
+		top: 25%;
+	}
+
+	.map__item:nth-of-type(20) {
+		top: 33%;
+	}
 }
