@@ -589,7 +589,7 @@ img {
 	}
 
 	.about__background {
-		right: -400px;
+		right: -520px;
 	}
 }
 
@@ -660,11 +660,15 @@ img {
 	.about__btn img {
 		height: 12px;
 	}
+
+	.about__background {
+		right: -350px;
+	}
 }
 
 @media (max-width: 500px) {
 	.about__background {
-		right: -200px;
+		right: -290px;
 		top: 10%;
 	}
 }
@@ -672,6 +676,11 @@ img {
 @media (max-width: 400px) {
 	.about__photo {
 		min-width: 180px;
+	}
+
+	.about__background {
+		right: -230px;
+		top: 10%;
 	}
 }
 
