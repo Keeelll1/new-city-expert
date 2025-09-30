@@ -15,7 +15,7 @@
                     <ul class="navigation__wrapper">
                         <li class="navigation__item"><a class="navigation__link" href="#about">обо мне</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">результаты</a></li>
-                        <li class="navigation__item"><a class="navigation__link" href="#">почему пхукет</a></li>
+                        <li class="navigation__item"><a class="navigation__link" href="#advantages">почему пхукет</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">объекты</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">этапы работы</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">вопросы</a></li>
@@ -40,7 +40,7 @@
                                 <ul class="navigation__wrapper navigation__wrapper--burger">
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#about">Обо мне</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Результаты</a></li>
-                                    <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Почему пхукет</a></li>
+                                    <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#advantages">Почему пхукет</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Объекты</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Этапы работы</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Вопросы</a></li>
@@ -53,7 +53,7 @@
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Иркутск</a></li>
                                 </ul>
                             </nav>
-                            <img class="burger__cross" src="/images/icons/cross.svg" alt="Крестик">
+                            <img class="burger__cross" src="/images/icons/cross-white.svg" alt="Крестик">
                         </div>
                     </div>
                 </nav>
@@ -135,16 +135,16 @@
                     <h2 class="title">Выберите свой идеальный район острова для покупки недвижимости</h2>
                     <p class="map__text">Нажмите на район на карте, чтобы посмотреть объекты и узнать подробности.</p>
                     <div class="map__content">
-                        <span class="map__item">пхукет</span>
-                        <span class="map__item">панва</span>
-                        <span class="map__item">чалонг и раваи</span>
-                        <span class="map__item">карон и ката</span>
-                        <span class="map__item">патонг</span>
-                        <span class="map__item">камала</span>
-                        <span class="map__item">сурин</span>
-                        <span class="map__item">банг тао</span>
-                        <span class="map__item">най янг</span>
-                        <span class="map__item">май као</span>
+                        <span class="map__item" data-beach="10">пхукет</span>
+                        <span class="map__item" data-beach="9">панва</span>
+                        <span class="map__item" data-beach="8">чалонг и раваи</span>
+                        <span class="map__item" data-beach="7">карон и ката</span>
+                        <span class="map__item" data-beach="6">патонг</span>
+                        <span class="map__item" data-beach="1">камала</span>
+                        <span class="map__item" data-beach="2">сурин</span>
+                        <span class="map__item" data-beach="3">банг тао</span>
+                        <span class="map__item" data-beach="4">най янг</span>
+                        <span class="map__item" data-beach="5">май као</span>
                         
                         <span class="map__item map__item--mobile">10</span>
                         <span class="map__item map__item--mobile">09</span>
@@ -160,46 +160,56 @@
                     </div>
                     <p class="map__text map__text--mobile">Нажмите на район, чтобы узнать о нем подробнее</p>
                     <div class="map__content--mobile">
-                        <div class="map__card">
+                        <div class="map__card" data-beach="1">
                             <span class="map__card--number">01</span>
                             <p class="map__card--text">Камала</p>
                         </div>
-                        <div class="map__card">
-                            <span class="map__card--number">02</span>
+                        <div class="map__card" data-beach="2">
+                            <span class="map__card--number">02</span> 
                             <p class="map__card--text">Сурин</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="3">
                             <span class="map__card--number">03</span>
                             <p class="map__card--text">Банг Тао</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="4">
                             <span class="map__card--number">04</span>
                             <p class="map__card--text">Най Янг</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="5">
                             <span class="map__card--number">05</span>
                             <p class="map__card--text">Май Као</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="6">
                             <span class="map__card--number">06</span>
                             <p class="map__card--text">Патонг</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="7">
                             <span class="map__card--number">07</span>
                             <p class="map__card--text">Карон, Ката</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="8">
                             <span class="map__card--number">08</span>
                             <p class="map__card--text">Чалонг, Раваи</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="9">
                             <span class="map__card--number">09</span>
                             <p class="map__card--text">Панва</p>
                         </div>
-                        <div class="map__card">
+                        <div class="map__card" data-beach="10">
                             <span class="map__card--number">10</span>
                             <p class="map__card--text">Пхукет-таун</p>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="advantages" id="advantages">
+            <div class="container">
+                <div class="advantages__wrapper">
+                    <h2 class="title">Почему Пхукет идеален как для короткого отдыха, так и для длительного проживания</h2>
+                    <div class="advantages__content">
+                        
                     </div>
                 </div>
             </div>
@@ -208,6 +218,197 @@
     <footer class="footer">
 
     </footer>
+    <div class="overlay">
+        <div class="popup-beach" data-beach="1">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-1.png" alt="пляж-1">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Камала</h3>
+                    <p>Скрытая бухта, наполненная спокойствием и зеленью. Камала словно создана для тех, кто ищет уединение, живописные виды и вдохновение в каждой детали природы.</p>
+                    <ul>
+                        <li>Уютный пляж в окружении холмов и зелени</li>
+                        <li>Подходит для спокойной семейной жизни</li>
+                        <li>Рядом знаменитая «Миля миллионеров»</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="2">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-2.png" alt="пляж-2">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Сурин</h3>
+                    <p>Сурин — это не просто курорт, это выбор тех, кто привык к высокому уровню жизни. Район входит в знаменитую «Милю миллионеров» благодаря роскошным виллам на холмах и изумительным панорамам на море. Идеальное сочетание элегантности, уединения и природы.</p>
+                    <ul>
+                        <li>Элитный район с виллами, утопающими в зелени</li>
+                        <li>Закаты, которые хочется фотографировать каждый вечер</li>
+                        <li>Уникальные пляжи с морскими соснами и атмосферой приватности</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="3">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-3.jpg" alt="пляж-3">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Банг Тао</h3>
+                    <p>Шик, простор и золотой песок. Бангтао притягивает тех, кто ценит комфорт и эстетику во всём. Здесь хочется жить, встречать закаты и наслаждаться каждым днём на фоне тропического рая.</p>
+                    <ul>
+                        <li>Один из самых протяжённых и красивых пляжей острова</li>
+                        <li>Элитные виллы и клубы у самой воды</li>
+                        <li>Атмосфера уюта, премиальности и простора</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="4">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-4.png" alt="пляж-4">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Най Янг</h3>
+                    <p>Сосны у кромки воды, почти нет людей, только вы, море и звуки природы. Най Янг — это место для медитации, созерцания и тишины, которое по атмосфере напоминает Мальдивы. Идеален для семейного отдыха.</p>
+                    <ul>
+                        <li>Редкий для Таиланда ландшафт с соснами у пляжа</li>
+                        <li>Идеален для уединения и отдыха без толп</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="5">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-5.png" alt="пляж-5">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Май Као</h3>
+                    <p>Почти нетронутый уголок Пхукета с бескрайним пляжем. Май Кхао выбирают те, кто мечтает о свободе, одиночестве и просторе — без компромиссов.</p>
+                    <ul>
+                        <li>Самый длинный и уединённый пляж острова</li>
+                        <li>Прогулки по пустынному берегу на закате</li>
+                        <li>Природа ваш главный сосед</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="6">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-6.png" alt="пляж-6">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Патонг</h3>
+                    <p>Если вы жаждете энергии, драйва и жизни на полную — Патонг ваш выбор. Здесь пульсует ночная жизнь, кипит улица Бангла Роуд и всегда найдётся повод для веселья.</p>
+                    <ul>
+                        <li>Эпицентр развлечений и тусовок</li>
+                        <li>Море возможностей: от торговых центров до клубов</li>
+                        <li>Яркая жизнь 24/7 — вы точно не заскучаете</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="7">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-7.png" alt="пляж-7">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Карон и Ката</h3>
+                    <p>Бирюзовая вода, шелковистый песок и виды, от которых захватывает дух. Карон и Ката — идеальный выбор для тех, кто ищет красоту, движение и атмосферу тропического отдыха.</p>
+                    <ul>
+                        <li>Одни из самых живописных пляжей острова</li>
+                        <li>Отличное место для серфинга и прогулок</li>
+                        <li>Баланс между спокойствием и инфраструктурой</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="8">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-8.png" alt="пляж-8">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Чалонг и Раваи</h3>
+                    <p>Здесь нет суеты, зато есть настоящая тайская атмосфера. Чалонг и Раваи притягивают тех, кто хочет почувствовать Пхукет изнутри, жить среди местных и наслаждаться неспешным ритмом.</p>
+                    <ul>
+                        <li>Аутентичность, тишина и вкусная еда</li>
+                        <li>Лучшие рынки морепродуктов</li>
+                        <li>Причал к островам и дайвингу мечты</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="9">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-9.jpg" alt="пляж-9">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Панва</h3>
+                    <p>Полуостров Панва — это Пхукет вне времени. Уединённые виллы с видом на залив, тишина, свежий бриз — здесь каждый момент словно из фильма о безупречном отдыхе.</p>
+                    <ul>
+                        <li>Восхитительные панорамные виды</li>
+                        <li>Идеально для жизни в стиле slow luxury</li>
+                        <li>Элитный, приватный и очень зелёный район</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-beach" data-beach="10">
+            <div class="popup-beach__wrapper">
+                <div class="popup-beach__cross">
+                    <img src="/images/icons/cross-black.svg" alt="Крест">
+                </div>
+                <div class="popup-beach__img">
+                    <img src="/images/beach/beach-10.png" alt="пляж-10">
+                </div>
+                <div class="popup-beach__content">
+                    <h3>Пхукет Олд Таун</h3>
+                    <p>Колорит, жизнь, культура — здесь бьётся сердце Пхукета. Город для тех, кто ценит движение, вкусную еду, рынки, шопинг и культурные прогулки.</p>
+                    <ul>
+                        <li>Исторические улочки и колониальная архитектура</li>
+                        <li>Гастрономическое разнообразие</li>
+                        <li>Отличное место для жизни, учёбы и бизнеса</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
