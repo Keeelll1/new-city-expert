@@ -1299,6 +1299,10 @@ img {
 		display: none;
 	}
 
+	.advantages__text {
+		gap: 15px;
+	}
+
 	.advantages__text h3 {
 		font-size: 18px;
 	}
