@@ -51,7 +51,88 @@ const showBeachPopup = () => {
     });
 };
 
+const switchSlider = () => {
+    const saleBtn = document.querySelector('.object__btn--sale')
+    const rentBtn = document.querySelector('.object__btn--rent')
+    const saleSlider = document.querySelector('.slider-sale')
+    const rentSlider = document.querySelector('.slider-rent')
+
+    saleBtn.addEventListener('click', () => {
+        saleBtn.classList.add('object__btn--active')
+        rentBtn.classList.remove('object__btn--active')
+        saleSlider.classList.add('slider-active')
+        rentSlider.classList.remove('slider-active')
+    })
+
+    rentBtn.addEventListener('click', () => {
+        rentBtn.classList.add('object__btn--active')
+        saleBtn.classList.remove('object__btn--active')
+        saleSlider.classList.remove('slider-active')
+        rentSlider.classList.add('slider-active')
+    })
+}
+
+
+const sliderSale = () => {
+    const swiper = new Swiper('.mySwiper', {
+        effect: 'coverflow',
+        grabCursor: true,
+        centeredSlides: true,
+        slidesPerView: 'auto',
+        initialSlide: 0,
+        spaceBetween: 60,
+        coverflowEffect: {
+            rotate: 0,
+            stretch: 0,
+            depth: 100,
+            modifier: 1.5,
+            slideShadows: false,
+        },
+        speed: 600,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        }
+    });
+}
+
+const sliderRent = () => {
+    const swiper = new Swiper('.mySwiper-rent', {
+        effect: 'coverflow',
+        grabCursor: true,
+        centeredSlides: true,
+        slidesPerView: 'auto',
+        initialSlide: 0,
+        spaceBetween: 60,
+        coverflowEffect: {
+            rotate: 0,
+            stretch: 0,
+            depth: 100,
+            modifier: 1.5,
+            slideShadows: false,
+        },
+        speed: 600,
+        navigation: {
+            nextEl: '.swiper-button-next-rent',
+            prevEl: '.swiper-button-prev-rent',
+        }
+    });
+}
+
+const updateSlider = () => {
+    document.querySelector('.object__btn--rent').addEventListener('click', function() {
+        setTimeout(() => {
+            const swiper = document.querySelector('.mySwiper-rent').swiper;
+            if (swiper) swiper.update();
+        }, 100);
+    });
+}
+
 window.addEventListener('DOMContentLoaded', () => {
     burgerMenu()
     showBeachPopup()
+    switchSlider()
+    sliderSale()
+    sliderRent()
+    updateSlider()
 })

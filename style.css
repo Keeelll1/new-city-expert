@@ -74,6 +74,8 @@ img {
 	--green: rgba(2, 78, 77, 1);
 	--gray: rgba(127, 127, 127, 1);
 	--overlay: rgba(9, 9, 9, 0.65);
+	--green-opacity: rgba(2, 78, 77, 0.3);
+	--white-opacity: rgba(255, 255, 255, 0.45);
 }
 
 .container {
@@ -1314,5 +1316,256 @@ img {
 	.advantages__content {
 		grid-template-columns: repeat(1, 1fr);
 		gap: 15px;
+	}
+}
+
+/* object */
+
+.object {
+	padding: 100px 0 150px 0;
+}
+
+.object__wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 70px;
+}
+
+.slider {
+	margin-top: 50px;
+	position: relative;
+}
+
+.swiper {
+	width: 100%;
+	margin: 0 auto;
+}
+
+.object__buttons {
+	padding: 10px 15px;
+	border-radius: 100px;
+	border: 1px solid var(--green);
+	width: fit-content;
+	display: flex;
+	gap: 10px;
+	margin: 0 auto;
+}
+
+.object__btn {
+	padding: 8px 35px;
+	background-color: var(--green-opacity);
+	color: var(--white);
+	border-radius: 100px;
+	font-size: 16px;
+	font-weight: 500;
+}
+
+.object__btn--active {
+	background-color: var(--green);
+}
+
+.swiper-slide {
+	transition: transform 0.3s ease;
+    max-width: 610px;
+	border-radius: 20px;
+	border: 1px solid var(--light-gray);
+	cursor: pointer !important;
+}
+
+.swiper-slide::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: var(--white-opacity);
+	border-radius: 20px;
+	opacity: 1;
+	transition: opacity 0.3s ease;
+	z-index: 5;
+}
+
+.object__card {
+	padding: 20px;
+	border-radius: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	background-color: var(--white);
+}
+
+.object__image {
+	position: relative;
+	cursor: pointer;
+}
+
+.object__plus {
+	position: absolute;
+	background-color: var(--green);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	top: 13px;
+	right: 13px;
+	border-radius: 50%;
+	width: 40px;
+	height: 40px;
+}
+
+.object__plus img {
+	width: 18px !important;
+	height: 18px !important;
+}
+
+.object__card img {
+	width: 100%;
+	height: 314px;
+	object-fit: cover;
+	border-radius: 20px;
+}
+
+.object__card h3 {
+	font-size: 34px;
+	font-weight: 500;
+}
+
+.object__card p {
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 17px;
+}
+
+.swiper-slide-active {
+	transform: scale(1.05);
+	z-index: 10;
+}
+
+.swiper-slide-active::after {
+  	opacity: 0;
+}
+
+.swiper-button-prev {
+    left: 25px;
+}
+
+.swiper-button-next {
+    right: 25px;
+}
+
+.swiper-button-next,
+.swiper-button-prev  {
+	width: 70px !important;
+	height: 70px !important;
+	border-radius: 50%;
+	background-color: var(--light-black);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	top: 50%;
+    transform: translateY(-50%);
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    display: none;
+}
+
+.swiper-button-prev-rent,
+.swiper-button-next-rent {
+	width: 70px !important;
+	height: 70px !important;
+	border-radius: 50%;
+	background-color: var(--light-black);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    position: absolute;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    z-index: 3;
+}
+
+.swiper-button-prev-rent {
+    left: 10px !important;
+    right: auto !important;
+}
+
+.swiper-button-next-rent {
+    right: 10px !important;
+    left: auto !important;
+}
+
+.slider-active {
+	display: block !important;
+}
+
+.slider {
+	display: none;
+}
+
+@media (max-width: 900px) {
+	.object {
+		padding: 50px 0 100px 0;
+	}
+}
+
+@media (max-width: 768px) {
+	.swiper-button-next,
+	.swiper-button-prev {
+		display: none !important;
+	}
+
+	.swiper-slide {
+		max-width: 446px;
+	}
+
+	.object__card h3 {
+		font-size: 28px;
+	}
+
+	.object__card img {
+		height: 229px;
+	}
+
+	.slider {
+		margin-top: 30px;
+	}
+
+	.object__wrapper {
+		gap: 50px;
+	}
+
+	.object__btn {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 470px) {
+	.slider {
+		padding: 0 20px 0 20px;
+	}
+
+	.object__plus {
+		width: 30px;
+		height: 30px;
+	}
+
+	.object__plus img {
+		width: 13px !important;
+		height: 13px !important;
+	}
+
+	.object__card {
+		gap: 10px;
+		padding: 10px;
+	}
+
+	.object__card h3 {
+		font-size: 18px;
+	}
+
+	.object__card p {
+		font-size: 11px;
 	}
 }

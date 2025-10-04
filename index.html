@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>New city expert</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 </head>
 <body>
     <header class="header">
@@ -16,7 +17,7 @@
                         <li class="navigation__item"><a class="navigation__link" href="#about">обо мне</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">результаты</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#advantages">почему пхукет</a></li>
-                        <li class="navigation__item"><a class="navigation__link" href="#">объекты</a></li>
+                        <li class="navigation__item"><a class="navigation__link" href="#object">объекты</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">этапы работы</a></li>
                         <li class="navigation__item"><a class="navigation__link" href="#">вопросы</a></li>
                     </ul>
@@ -41,7 +42,7 @@
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#about">Обо мне</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Результаты</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#advantages">Почему пхукет</a></li>
-                                    <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Объекты</a></li>
+                                    <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#object">Объекты</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Этапы работы</a></li>
                                     <li class="navigation__item navigation__item--burger"><a class="navigation__link" href="#">Вопросы</a></li>
                                 </ul>
@@ -253,6 +254,163 @@
                 </div>
             </div>
         </section>
+        <section class="object" id="object">
+            <div class="container">
+                <div class="object__wrapper">
+                    <h2 class="title">Примеры доступных объектов</h2>
+                    <div class="object__content">
+                        <div class="object__buttons">
+                            <button class="object__btn object__btn--active object__btn--sale">Продажа</button>
+                            <button class="object__btn object__btn--rent">Аренда</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider slider-active slider-sale">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-1.jpg" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 1</h3>
+                                <p>Потрясающий кондоминиумный комплекс, расположенный всего в 800 метрах от пляжа Камала на западном побережье Пхукета. Идеальный выбор с современным дизайном  и широким спектром удобств.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-2.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 2</h3>
+                                <p>Новый год в Новой квартире! Ключи в ноябре 2025 года. Кондо бизнес-класса, с небольшим количеством квартир, что положительно отражается на проживании как в Клубном доме.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-3.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 3</h3>
+                                <p>Прекрасное решение для тех, кто не хочет жить в многоквартирном комплексе. Вилла с 2 спальнями по цене 2к квартиры с большой кухней гостиной, собственным бассейном и парковкой. Для больших семей имеются виллы на 3 и 4 спальни.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-4.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 4</h3>
+                                <p>Идеальное решение для тех, кто ценит комфорт, безопасность и развитую инфраструктуру. Этот малоэтажный жилой комплекс (7 этажей) предлагает уютные апартаменты по доступной цене.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-5.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 5</h3>
+                                <p>Расположенный в живописном районе Найянг, всего в нескольких шагах от одноименного пляжа, этот комплекс предлагает гармоничное сочетание современного дизайна и природного очарования.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-6.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 6</h3>
+                                <p>Застройщик предлагает уникальный взгляд на вечную красоту побережья Пхукета. Здесь вы сможете насладиться спокойствием местных рыбацких деревень и захватывающими закатами на мысе Промтеп.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev">
+                    <img src="/images/icons/arrow-left.svg" alt="Стрелка">
+                </div>
+                <div class="swiper-button-next">
+                    <img src="/images/icons/arrow-right.svg" alt="Стрелка">
+                </div>
+            </div>
+            <div class="slider slider-rent">
+                <div class="swiper mySwiper-rent">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-rent-1.jpg" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 1</h3>
+                                <p>Однокомнатный апартамент с отдельной спальней и кухней-гостиной 29м. Полностью меблированный и оснащен всей необходимой бытовой техникой.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-2.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 2</h3>
+                                <p>Новый год в Новой квартире! Ключи в ноябре 2025 года. Кондо бизнес-класса, с небольшим количеством квартир, что положительно отражается на проживании как в Клубном доме.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-5.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 3</h3>
+                                <p>Прекрасное решение для тех, кто не хочет жить в многоквартирном комплексе. Вилла с 2 спальнями по цене 2к квартиры с большой кухней гостиной, собственным бассейном и парковкой. Для больших семей имеются виллы на 3 и 4 спальни.</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="object__card">
+                                <div class="object__image">
+                                    <div class="object__plus">
+                                        <img src="/images/icons/plus.svg" alt="Плюс">
+                                    </div>
+                                    <img src="/images/object-rent-2.png" alt="Картинка объекта">
+                                </div>
+                                <h3>Объект 4</h3>
+                                <p>Современный жилой комплекс на Бангтао, созданный для тех, кто ценит гармонию с природой и высокий уровень комфорта. Расположенный в живописной локации, он обеспечивает быстрый доступ к лучшим пляжам острова.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev swiper-button-prev-rent">
+                    <img src="/images/icons/arrow-left.svg" alt="Стрелка">
+                </div>
+                <div class="swiper-button-prev swiper-button-next-rent">
+                    <img src="/images/icons/arrow-right.svg" alt="Стрелка">
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="footer">
 
@@ -448,6 +606,7 @@
             </div>
         </div>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
