@@ -93,6 +93,47 @@ const showSalePopup = () => {
     });
 };
 
+const showRentPopup = () => {
+    const overlay = document.querySelector('.overlay');
+    const openBtns = document.querySelectorAll('[data-rent]');
+    const popups = document.querySelectorAll('.popup-object');
+    const closeBtns = document.querySelectorAll('.popup-object__cross');
+
+    openBtns.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+
+            const popupId = trigger.getAttribute('data-rent');
+
+            popups.forEach(popup => popup.classList.remove('active'));
+
+            const popupToShow = document.querySelector(`.popup-object[data-rent="${popupId}"]`);
+
+            if (popupToShow) {
+                popupToShow.classList.add('active');
+                overlay.classList.add('active');
+                document.body.classList.add('lock');
+            }
+        });
+    });
+
+    closeBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            overlay.classList.remove('active');
+            popups.forEach(p => p.classList.remove('active'));
+            document.body.classList.remove('lock');
+        });
+    });
+
+    overlay.addEventListener('click', e => {
+        if (e.target === overlay) {
+            overlay.classList.remove('active');
+            popups.forEach(p => p.classList.remove('active'));
+            document.body.classList.remove('lock');
+        }
+    });
+};
+
 const switchSlider = () => {
     const saleBtn = document.querySelector('.object__btn--sale')
     const rentBtn = document.querySelector('.object__btn--rent')
@@ -177,4 +218,5 @@ window.addEventListener('DOMContentLoaded', () => {
     sliderRent()
     updateSlider()
     showSalePopup()
+    showRentPopup()
 })

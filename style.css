@@ -1537,8 +1537,8 @@ img {
 }
 
 .popup-object__cross img {
-	width: 17px;
-	height: 17px;
+	width: 17px !important;
+	height: 17px !important;
 }
 
 .popup-object__content {
@@ -1612,11 +1612,20 @@ img {
 	display: flex;
 	gap: 50px;
 	align-items: center;
+	justify-content: space-between;
+}
+
+.popup-object__inner ul {
+	margin-top: 10px;
 }
 
 .popup-object__cost--inner span {
 	font-size: 18px;
 	font-weight: 600;
+}
+
+.popup-object__card--text {
+	margin: 0 !important;
 }
 
 @media (max-width: 900px) {
@@ -1654,6 +1663,32 @@ img {
 	.object__btn {
 		font-size: 14px;
 	}
+
+	.popup-object {
+		width: 90vw;
+	}
+}
+
+@media (max-width: 650px) {
+	.popup-object {
+		padding: 10px;
+		gap: 20px;
+		border-radius: 15px;
+	}
+
+	.popup-object__cross {
+		top: 10px;
+		right: 10px;
+	}
+
+	.popup-object__card {
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	.popup-object__img img {
+		height: 300px;
+	}
 }
 
 @media (max-width: 470px) {
@@ -1682,5 +1717,52 @@ img {
 
 	.object__card p {
 		font-size: 11px;
+	}
+
+	.popup-object__img img {
+		height: 200px;
+	}
+
+	.popup-object__cost--inner {
+		gap: 20px;
+		align-items: flex-start;
+	}
+
+	.popup-object__cross {
+		width: 27px;
+		height: 27px;
+	}
+
+	.popup-object__cross img {
+		width: 12px !important;
+		height: 12px !important;
+	}
+
+	.popup-object__text {
+		font-size: 10px;
+	}
+
+	.popup-object__card {
+		gap: 10px;
+	}
+
+	.popup-object__card p {
+		font-size: 10px;
+	}
+
+	.popup-object__card li {
+		font-size: 10px;
+	}
+
+	.popup-object__price p {
+		font-size: 12px;
+	}
+
+	.popup-object__cost--inner p {
+		font-size: 12px;
+	}
+
+	.popup-object__cost--inner span {
+		font-size: 16px;
 	}
 }
