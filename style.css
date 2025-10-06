@@ -20,6 +20,7 @@ html {
 
 body {
 	font-family: 'Montserrat', sans-serif;
+	background-color: rgba(245, 245, 245, 1);
 }
 
 body.lock {
@@ -303,6 +304,7 @@ img {
 	display: flex;
 	flex-direction: column;
 	gap: 31px;
+	background-color: var(--white);
 }
 
 .intro__content h1 {
@@ -340,6 +342,7 @@ img {
 	display: flex;
 	gap: 20px;
 	align-items: center;
+	background-color: var(--white);
 }
 
 .intro__offer span {
@@ -488,6 +491,7 @@ img {
 	flex-direction: column;
 	gap: 20px;
 	border-left: none;
+	background-color: var(--white);
 }
 
 .about__content--end-mobile,
@@ -1235,6 +1239,7 @@ img {
 	padding: 30px;
 	display: flex;
 	flex-direction: column;
+	background-color: var(--white);
 }
 
 .advantages__icon {
@@ -1765,4 +1770,13 @@ img {
 	.popup-object__cost--inner span {
 		font-size: 16px;
 	}
+}
+
+/* results */
+
+.results {
+	padding: 100px 0 100px 0;
+	border: 1px solid var(--light-brown);
+	border-radius: 50px;
+	background-color: var(--white);
 }
