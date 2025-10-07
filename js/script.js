@@ -231,6 +231,53 @@ const openFaq = () => {
     })
 }
 
+const animateFaqOnScroll = () => {
+    const faqItems = document.querySelectorAll('.faq__item');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, index * 150);
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+
+    faqItems.forEach(item => {
+        observer.observe(item);
+    });
+}
+
+const animateMeOnScroll = () => {
+    const isMobile = window.innerWidth <= 1000;
+    
+    if (isMobile) {
+        const meWrapper = document.querySelector('.me__wrapper');
+        meWrapper.classList.add('animated');
+        return;
+    }
+    
+    const meSection = document.querySelector('.me');
+    const meWrapper = document.querySelector('.me__wrapper');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                meWrapper.classList.add('animated');
+            }
+        });
+    }, {
+        threshold: 0.3,
+        rootMargin: '0px 0px -100px 0px'
+    });
+
+    observer.observe(meSection);
+}
+
 const form = () => {
     let selector = document.querySelector("#tel")
     let im = new Inputmask("+7 (999) 999-99-99")
@@ -301,5 +348,7 @@ window.addEventListener('DOMContentLoaded', () => {
     showSalePopup()
     showRentPopup()
     openFaq()
+    animateFaqOnScroll()
     form()
+    animateMeOnScroll()
 })
