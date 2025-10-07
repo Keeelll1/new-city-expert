@@ -629,7 +629,43 @@
                 </div>
             </div>
         </section>
-        <section class="dfds"></section>
+        <section class="me">
+            <img src="/images/icons/circle.svg" alt="Круг" class="me__background">
+            <div class="container">
+                <div class="me__wrapper">
+                    <div class="me__left">
+                        <div class="me__title">
+                            <h3>Хотите получить подборку?</h3>
+                            <p>Заполните форму, и я лично подберу для вас лучшие варианты жилья и инвестиций на острове.</p>
+                        </div>
+                        <form id="form" class="form" autocomplete="on">
+                            <div class="form__input-box">
+                                <input class="form__input-inp" type="text" id="name" name="name" placeholder="Как к вам обращаться?" autocomplete="on">
+                            </div>
+                            <div class="form__input-box">
+                                <input class="form__input-inp" type="tel" id="tel" name="tel" placeholder="+7 (___) ___-__-__" autocomplete="on">
+                            </div>
+                            <div class="form__input-box">
+                                <select id="messenger" name="messenger" required>
+                                    <option value="" disabled selected>Выберите мессенджер</option>
+                                    <option value="whatsapp">WhatsApp</option>
+                                    <option value="telegram">Telegram</option>
+                                    <option value="viber">Viber</option>
+                                </select>
+                            </div>
+                            <button class="form__btn" type="submit">Получить подборку</button>
+                        </form>
+                        <p class="conf">Отправляя запрос Вы соглашаетесь с <span>политикой конфиденциальности</span></p>
+                    </div>
+                    <div class="me__right">
+                        <div class="me__name">
+                            <h3>Елена</h3>
+                            <p>Ваш персональный менеджер по подбору недвижимости на Пхукете</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="footer">
 
@@ -1209,6 +1245,8 @@
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="script.js"></script>
+    <script src="js/inputmask.min.js"></script>
+    <script src="js/just-validate.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
