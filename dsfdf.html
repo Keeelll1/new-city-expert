@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 этапов сотрудничества с New City Expert</title>
+    <style>
+        :root {
+            --green: #2a7d70;
+            --white: #ffffff;
+            --brown: #a86a3d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stages {
+            border-radius: 50px;
+            background-color: var(--green);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .stages__wrapper {
+            display: flex;
+            justify-content: space-between;
+            min-height: 800px;
+        }
+
+        .stages__left {
+            display: flex;
+            flex-direction: column;
+            padding: 50px 40px;
+            width: 45%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stages__number {
+            margin-top: 50px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--white);
+            transition: transform 0.3s ease;
+        }
+
+        .stages__number.sticky {
+            position: fixed;
+            top: 50px;
+            width: calc(45% - 80px);
+            z-index: 10;
+        }
+
+        .stages__number.bottom {
+            position: absolute;
+            bottom: 200px;
+            top: auto;
+        }
+
+        .stages__number span {
+            font-size: 200px;
+            font-weight: 400;
+            font-family: 'Inter', sans-serif;
+            line-height: 1;
+        }
+
+        .stages__number p {
+            max-width: 390px;
+            font-size: 40px;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .stages__left a {
+            color: var(--white);
+            font-size: 18px;
+            font-weight: 700;
+            padding: 24px 64px;
+            background-color: var(--brown);
+            width: fit-content;
+            border-radius: 100px;
+            transition: transform 0.2s ease;
+            text-decoration: none;
+            margin-top: 30px;
+            display: inline-block;
+        }
+
+        .stages__left a:hover {
+            transform: scale(1.05);
+        }
+
+        .stages__right {
+            width: 55%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="4" height="100%" viewBox="0 0 4 100%"><line x1="2" y1="0" x2="2" y2="100%" stroke="white" stroke-width="2" stroke-dasharray="5,5"/></svg>') no-repeat;
+            background-position: 37px 0;
+            position: relative;
+        }
+
+        .stages__right--inner {
+            margin-top: 87px;
+            margin-bottom: 80px;
+            display: flex;
+            flex-direction: column;
+            gap: 90px;
+            padding-right: 40px;
+        }
+
+        .stages__content {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            opacity: 0;
+            transform: translateX(30px);
+            transition: all 0.6s ease;
+        }
+
+        .stages__content.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .stages__content--left {
+            font-size: 30px;
+            font-weight: 500;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 73px;
+            height: 73px;
+            background-color: var(--white);
+            border-radius: 50%;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stages__content p {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--white);
+            max-width: 345px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Дополнительный контент для демонстрации скролла -->
+    <div style="height: 200px; display: flex; align-items: center; justify-content: center;">
+        <h2>Прокрутите вниз чтобы увидеть анимацию</h2>
+    </div>
+
+    <section class="stages" id="stages">
+        <div class="container">
+            <div class="stages__wrapper">
+                <div class="stages__left">
+                    <div class="stages__number">
+                        <span>7</span>
+                        <p>Этапов сотрудничества с New City Expert</p>
+                    </div>
+                    <a href="#">Получить подборку</a>
+                </div>
+                <div class="stages__right">
+                    <div class="stages__right--inner">
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>01</span>
+                            </div>
+                            <p>Встреча с персональным менеджером</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>02</span>
+                            </div>
+                            <p>Подбор недвижимости</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>03</span>
+                            </div>
+                            <p>Проведение совместных переговоров с застройщиком</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>04</span>
+                            </div>
+                            <p>Юридическая проверка контракта, подготовка и сопровождение сделки</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>05</span>
+                            </div>
+                            <p>Постпродажное обслуживание</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>06</span>
+                            </div>
+                            <p>Информирование об этапах строительства</p>
+                        </div>
+                        <div class="stages__content">
+                            <div class="stages__content--left">
+                                <span>07</span>
+                            </div>
+                            <p>Помощь в последующей эксплуатации</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Дополнительный контент для демонстрации скролла -->
+    <div style="height: 800px;"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const stagesSection = document.getElementById('stages');
+            const stagesNumber = document.querySelector('.stages__number');
+            const stagesContent = document.querySelectorAll('.stages__content');
+            const stagesLeft = document.querySelector('.stages__left');
+            
+            // Функция для управления положением блока с цифрой 7
+            function handleStagesNumber() {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                const sectionRect = stagesSection.getBoundingClientRect();
+                const sectionTop = sectionRect.top + scrollTop;
+                const sectionBottom = sectionTop + sectionRect.height;
+                const leftHeight = stagesLeft.offsetHeight;
+                const numberHeight = stagesNumber.offsetHeight;
+                
+                // Если секция полностью видна
+                if (scrollTop >= sectionTop && scrollTop + window.innerHeight <= sectionBottom + numberHeight) {
+                    stagesNumber.classList.add('sticky');
+                    stagesNumber.classList.remove('bottom');
+                } 
+                // Если дошли до нижней части секции
+                else if (scrollTop + window.innerHeight >= sectionBottom + numberHeight) {
+                    stagesNumber.classList.remove('sticky');
+                    stagesNumber.classList.add('bottom');
+                } 
+                // Если находимся выше секции
+                else {
+                    stagesNumber.classList.remove('sticky');
+                    stagesNumber.classList.remove('bottom');
+                }
+            }
+            
+            // Функция для проверки, находится ли элемент в области видимости
+            function isElementInViewport(el) {
+                const rect = el.getBoundingClientRect();
+                return (
+                    rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.85 &&
+                    rect.bottom >= 0
+                );
+            }
+            
+            // Функция для обработки появления элементов этапов
+            function handleStagesContent() {
+                stagesContent.forEach(stage => {
+                    if (isElementInViewport(stage)) {
+                        stage.classList.add('visible');
+                    }
+                });
+                
+                handleStagesNumber();
+            }
+            
+            // Инициализация - показать элементы, которые уже в области видимости
+            handleStagesContent();
+            
+            // Добавление обработчика события скролла
+            window.addEventListener('scroll', handleStagesContent);
+            
+            // Обработчик для кнопки "Получить подборку"
+            document.querySelector('.stages__left a').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Форма для получения подборки будет здесь!');
+            });
+        });
+    </script>
+</body>
+</html>
