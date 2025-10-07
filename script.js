@@ -210,6 +210,27 @@ const updateSlider = () => {
     });
 }
 
+const openFaq = () => {
+    const openBtn = document.querySelectorAll('.faq__header')
+    
+    openBtn.forEach(item => {
+        item.addEventListener('click', () => {
+            const faqItem = item.parentElement;
+            const isActive = faqItem.classList.contains('active');
+
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            if (!isActive) {
+                faqItem.classList.add('active');
+            } else {
+                faqItem.classList.remove('active');
+            }
+        })
+    })
+}
+
 window.addEventListener('DOMContentLoaded', () => {
     burgerMenu()
     showBeachPopup()
@@ -219,4 +240,5 @@ window.addEventListener('DOMContentLoaded', () => {
     updateSlider()
     showSalePopup()
     showRentPopup()
+    openFaq()
 })
