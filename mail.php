@@ -11,13 +11,13 @@ $data = json_decode($json, true); // Преобразование json
 // Данные
 $name = $data['name'];
 $tel = $data['tel'];
-$msg = $data['msg'];
+$messenger = $data['messenger'];
 
 // Контент письма
 $title = 'Заявка с сайта'; // Название письма
 $body = '<p>Имя: <strong>'.$name.'</strong></p>'.
         '<p>Телефон: <strong>'.$tel.'</strong></p>'.
-        '<p>Сообщение: <strong>'.$msg.'</strong></p>';
+        '<p>Сообщение: <strong>'.$messenger.'</strong></p>';
 
 // Настройки PHPMailer
 $mail = new PHPMailer\PHPMailer\PHPMailer();
@@ -28,16 +28,16 @@ try {
   $mail->SMTPAuth   = true;
 
   // Настройки почты отправителя
-  $mail->Host       = 'smtp.mail.ru'; // SMTP сервера вашей почты
-  $mail->Username   = 'pecherskiy_consulting@mail.ru'; // Логин на почте
-  $mail->Password   = '77mvY7tvbswUJuQx5bHK'; // Пароль на почте
+  $mail->Host       = 'smtp.gmail.com'; // SMTP сервера вашей почты
+  $mail->Username   = 'почта'; // Логин на почте
+  $mail->Password   = ''; // Пароль на почте
   $mail->SMTPSecure = 'ssl';
   $mail->Port       = 465;
 
-  $mail->setFrom('pecherskiy_consulting@mail.ru', 'Заявка с сайта'); // Адрес самой почты и имя отправителя
+  $mail->setFrom('почта', 'Заявка с сайта'); // Адрес самой почты и имя отправителя
 
   // Получатель письма
-  $mail->addAddress('pecherskiy_consulting@mail.ru');
+  $mail->addAddress('почта');
 
   // Отправка сообщения
   $mail->isHTML(true);
